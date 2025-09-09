@@ -1,21 +1,20 @@
-function Navbar() {
-    return (
-        <>
-            <div className='w-full flex justify-center py-4
-            			   bg-green-500 text-white'>
-            
-                <div className="container flex justify-between text-lg mx-8">
-                    Farmacia Nobre Vida
+import { Link } from "react-router-dom";
 
-                    <div className='flex gap-4'>
-                        Medicamentos   
-                        Vitaminas   
-                        Suplementos
-                    </div>
-                </div>
-            </div>
-        </>
-    )
+function Navbar() {
+  return (
+    <div>
+      <div className="container flex justify-between text-lg mx-8">
+        <Link to="/home" className="text-2xl font-bold">Farmacia Nobre Vida</Link>
+
+        <div className="flex gap-4">
+          <div>
+            <Link to="/categoria" className="text-2xl font-bold">Medicamentos</Link></div>
+          <div>Vitaminas</div>
+          <div>Suplementos</div>
+        </div>
+      </div>
+    </div>
+  );
 }
 
-export default Navbar
+export default Navbar;
